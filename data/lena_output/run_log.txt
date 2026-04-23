@@ -1,0 +1,7 @@
+timestamp: 2026-04-22 20:18:07
+input_dir: data/lena_input
+output_dir: data/lena_output
+images_processed: 1
+image_size: 1024x768
+total_pixels: 786432
+kernel+copy_time_ms: 0.3592

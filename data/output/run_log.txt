@@ -1,0 +1,10 @@
+timestamp: 2026-04-23 02:51:32
+input_dir: data/input
+output_dir: data/output
+images_processed: 200
+image_size: 256x256
+total_pixels: 13107200
+preprocessing: box_blur_3x3 + contrast_stretch
+contrast_gain: 1.25
+brightness_offset: 8
+kernel+copy_time_ms: 28.1855
